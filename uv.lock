@@ -11,19 +11,30 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "agario-kit" }]
+requires-dist = [{ name = "agario-kit", editable = "../agario-public" }]
 
 [[package]]
 name = "agario-kit"
-version = "2026.1.6"
-source = { registry = "https://pypi.org/simple" }
+version = "2026.1.20"
+source = { editable = "../agario-public" }
 dependencies = [
     { name = "dotmap" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/54/e2/82807d15f3e4e5533e1f14fd465fb1ce3361388acbd91517ca6ed15a8b5e/agario_kit-2026.1.6.tar.gz", hash = "sha256:ac021787baf347c9fc312e3b3ceb262dc3f697b19044d2816cd71a405c70fe86", size = 41302, upload-time = "2026-07-01T05:12:09.126Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/8a/a1/9f8637b5c81e995a347403ef5f25a61270fbe6c55e57621c4fa406ad0efb/agario_kit-2026.1.6-py3-none-any.whl", hash = "sha256:17635deaacf3406841b5a55f62a70aa1014bbd7a2c17aa1ae72b5c8806117fa9", size = 53654, upload-time = "2026-07-01T05:12:07.817Z" },
+
+[package.metadata]
+requires-dist = [
+    { name = "dotmap", specifier = ">=1.3.30" },
+    { name = "pydantic", specifier = ">=2.11.7" },
+]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "build" },
+    { name = "mypy" },
+    { name = "pre-commit" },
+    { name = "pytest", specifier = ">=8.4.1" },
+    { name = "twine" },
 ]
 
 [[package]]
